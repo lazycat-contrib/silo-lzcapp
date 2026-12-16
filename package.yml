@@ -1,5 +1,5 @@
 package: community.lazycat.app.silo
-version: 2026.12.7
+version: 2026.12.16
 name: SILO
 description: "S3-compatible object storage, a MinIO fork maintained by PGSTY"
 min_os_version: 1.5.0
